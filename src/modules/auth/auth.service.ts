@@ -25,7 +25,6 @@ const signinUser = async (email: string, password: string) => {
       expiresIn: "7d",
     },
   );
-  console.log({ token });
   return { token, user };
 };
 

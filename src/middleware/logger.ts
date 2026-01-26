@@ -8,9 +8,9 @@ const logger = (req: Request, res: Response, next: NextFunction) => {
     const statusCode = res.statusCode;
     const userAgent = req.get("user-agent") || "Unknown Device";
 
-    console.log(
-      `[${new Date().toISOString()}] ${method} ${path} | Status: ${statusCode} | Time: ${duration}ms | IP: ${ip} | Device: ${userAgent}`,
-    );
+    // console.log(
+    //   `[${new Date().toISOString()}] ${method} ${path} | Status: ${statusCode} | Time: ${duration}ms | IP: ${ip} | Device: ${userAgent}`,
+    // );
   });
 
   next();
